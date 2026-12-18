@@ -78,3 +78,33 @@ Temp final: 25.99 C vs 31.62 C
 Encendidos calefactor: 3 vs 7
 Encendidos bomba: 4 vs 5
 ```
+```text
+                  SIMULADOR DE BIORREACTOR
+                  (Python / Google Colab)
+                             |
+        +--------------------+--------------------+
+        |                                         |
+        PARTE 1: menu_principal()                 PARTE 2: menu()
+        (Mecánica, química y crecimiento)         (Sistema eléctrico)
+        |                                         |
+        |-- 1. Parte mecánica                     |-- 1. Cambiar parámetros
+        |      tiempo_alimentacion()              |      pedir_numero()
+        |                                         |
+        |-- 2. Parte química                      |-- 2. Correr simulación
+        |      capacidad_maxima() = K             |      simular_sistema():
+        |                                         |      - calcular_termostato()
+        |-- 3. Simular crecimiento                |      - controlar_bomba()
+        |      simular_crecimiento()              |      - ajustar_tasa()
+        |      poblacion_logistica()              |      - ver_alerta()
+        |      tiempo_al_porcentaje() (90%)       |      - para si T >= 45 °C
+        |      graficar() con matplotlib          |
+        |                                         |-- 3. Guardar escenario
+        |-- 4. Salir                              |      (máximo 2)
+                                                  |
+                                                  |-- 4. Comparar 2 escenarios
+                                                  |
+                                                  |-- 5. Ejecutar pruebas
+                                                  |      probar() (5 casos)
+                                                  |
+                                                  |-- 6. Salir
+```
