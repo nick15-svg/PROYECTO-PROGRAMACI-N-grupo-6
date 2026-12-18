@@ -2,7 +2,7 @@
 Acá estará subido el proyecto de programación del grupo 6 conformado por Introducción  Este programa simula el crecimiento de una población de bacterias en un biorreactor, cuya capacidad máxima depende del nutriente disponible.  Integrantes: Natalia Lucia Medina Rincón , Sara Sofía y Nicolas Alejandro Portillo Ascanio
 # Proyecto de Programación - Simulador de Biorreactor
 
-Este es el proyecto del grupo 6 para la clase de Programación de Computadores en la Universidad Nacional de Colombia. El código lo hicimos en Python dentro de Google Colab y está guardado en el archivo `PROYECTO_PROGRAMACIÓN_grupo_6.ipynb`.
+Este es el proyecto del grupo 6 para la clase de Programación de Computadores en la Universidad Nacional de Colombia. El código lo hicimos en Python dentro de Google Colab.
 
 La idea del programa es simular de forma básica cómo funciona un biorreactor, juntando el crecimiento de las bacterias con el control de temperatura y de nutrientes.
 
